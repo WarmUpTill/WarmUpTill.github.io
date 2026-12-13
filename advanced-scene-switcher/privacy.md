@@ -5,7 +5,7 @@ permalink: /advanced-scene-switcher/privacy
 
 # Privacy Policy
 
-Effective date: 2026-11-10
+Effective date: 2026-12-13
 
 This policy describes how the Advanced Scene Switcher plugin for OBS Studio
 handles data when you use its YouTube features.
@@ -31,7 +31,10 @@ features you configure:
 
 - The channel ID and channel name of the connected account.
 - Your live broadcasts (title, description, status, scheduled start time,
-  settings) and live streams (stream key association, stream health).
+  settings, live chat ID) and live streams (stream key association, stream
+  health).
+- Statistics of your live broadcasts: the current number of viewers, the
+  total number of views, the number of likes and the actual start time.
 - The list of YouTube video categories.
 
 ## Data the plugin sends to YouTube
@@ -40,7 +43,14 @@ Only when you configure a macro to do so, the plugin:
 
 - Creates, starts and ends live broadcasts with the title, description,
   privacy, category and other settings you entered.
-- Uploads a thumbnail image file you selected.
+- Changes the title or description of a live broadcast to the text you
+  entered.
+- Inserts ad breaks into a live broadcast.
+- Uploads a thumbnail image for a live broadcast, either from a file you
+  selected or from an image stored in a plugin variable, for example a
+  screenshot of OBS.
+- Sends chat messages you entered to the live chat of a broadcast, as the
+  connected YouTube channel.
 
 ## Storage
 
