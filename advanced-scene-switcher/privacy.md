@@ -5,7 +5,7 @@ permalink: /advanced-scene-switcher/privacy
 
 # Privacy Policy
 
-Effective date: 2026-12-13
+Effective date: 2026-12-24
 
 This policy describes how the Advanced Scene Switcher plugin for OBS Studio
 handles data when you use its YouTube features.
@@ -35,6 +35,9 @@ features you configure:
   health).
 - Statistics of your live broadcasts: the current number of viewers, the
   total number of views, the number of likes and the actual start time.
+- Messages in the live chat of your broadcasts: the message text, when it was
+  sent, and the display name, channel ID and role (channel owner, moderator,
+  member, verified) of the person who sent it.
 - The list of YouTube video categories.
 
 ## Data the plugin sends to YouTube
@@ -60,6 +63,9 @@ Only when you configure a macro to do so, the plugin:
   and secret.
 - Short-lived access tokens and API responses are only kept in memory while
   OBS is running. Responses are cached for at most 30 seconds.
+- Chat messages are only kept in memory until your macros have checked them.
+  They are only saved if you configure a macro to do so, for example by
+  writing a message to a plugin variable.
 - Exported macros do not contain the client secret or the refresh token. The
   plugin's full settings export does contain them, so treat that file as
   private.
